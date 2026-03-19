@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="Ilovejs"></p>
+    <p id="Ilovecss"></p>
+    <script>
+        let grade = prompt("Input yo grade twin (A/B/C/D/F)");
+        grade = grade.toUpperCase();
+        grade = grade.trim();
+
+        if(grade == "A" || grade == "B") {
+            Ilovejs.innerHTML = "Excellant";
+        }else if(grade == "C" ) {
+            Ilove.innerHTML = "You passed";
+        } else if(grade == "D") {
+            Ilovejs.innerHTML = "Needs improvement";
+        } else if(grade == "F") {
+            Ilovejs.innerHTML = "Failed";
+        } else {
+            Ilovejs.innerHTML = "Input valid grade, bum"
+        }
+
+       switch(grade) {
+        case "A":
+        case "B":
+            Ilovecss.innerHTML = "Excellent";
+        break;
+        case "C":
+            Ilovecss.innerHTML = "You passed";
+        break;
+        case "D": 
+            Ilovecss.innerHTML = "Needs improvement";
+        break;
+        case "F":
+            Ilovecss.innerHTML = "Failed";
+        break;
+        default:
+            Ilovecss.innerHTML = "Input an invalid grade cuh";
+        break;
+       }
+    </script>
+</body>
+</html>
